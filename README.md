@@ -71,6 +71,17 @@ generator learns the face (pivotal tuning), and the latent moves along a directi
 - **No caricatures.** The East Asian direction also learned near-closed eyes; Natio opens the eyes again by as
   much as the face moved along it. Gender is held with FairFace, as in Chronos.
 
+## Inoculant
+
+**Inoculant: poison / cure...** in the side panel (when [Inoculant](https://github.com/CursedPrograms/Inoculant) is installed):
+
+- **Save with poison:** saved pictures get an almost invisible cloak on the faces, against face swaps and face
+  recognition. Inoculant's report (how far the face moved from you) shows in the status line.
+- **Cure poison when I open a photo:** photos you open are checked for a cloak and washed with Inoculant's
+  purifiers first.
+- Strength, steps, texture, colour, robustness and the cure's JPEG quality, blur and shrink are sliders.
+- The settings are shared by every Changeling.
+
 ## Licenses
 
 The code is MIT (e4e and rosinality's stylegan2-pytorch are MIT). The StyleGAN2 FFHQ weights are under NVIDIA's
